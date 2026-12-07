@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-11-30",
-  "windowStart": "2026-11-30",
-  "windowEnd": "2027-03-02",
+  "lastUpdated": "2026-12-07",
+  "windowStart": "2026-12-07",
+  "windowEnd": "2027-03-09",
   "sources": [
     {
       "name": "Microsoft Reactor",
@@ -141,289 +141,6 @@
       "description": "A multi-week guided adoption cohort. Open worldwide; live times follow the APJ schedule."
     },
     {
-      "id": "reactor-27687",
-      "title": "FrontierX – Intro",
-      "start": "2026-12-01T03:30:00.000Z",
-      "end": "2026-12-01T12:30:00.000Z",
-      "format": "Online",
-      "location": "Worldwide livestream",
-      "topics": [
-        "AI Applications",
-        "Microsoft AI",
-        "Microsoft Foundry",
-        "Microsoft 365",
-        "Copilot",
-        "AI"
-      ],
-      "cost": "Free",
-      "language": "English",
-      "organizer": "Microsoft Reactor",
-      "url": "https://developer.microsoft.com/reactor/events/27687",
-      "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
-      "description": "Introducing the FrontierX Series! What is the FrontierX Series, who is it for, and how can you get started building with AI? This series is designed for developers, architects, technology enthusiasts, and AI practitioners who want to move beyond using AI tools and start building real-world AI-powered solutions. Through weekly live sessions featuring Microsoft experts, industry speakers, developers, and community leaders, we'll explore topics across Microsoft Copilot, Microsoft 365, Copilot Studio, Microsoft Foundry, AI models, prompt engineering, workflows, and intelligent agents. Expect technical deep dives, live demos, hands-on insights, customer success stories, and practical guidance on applying AI to real-world scenarios. Whether you're just starting your AI journey or looking to take your development skills to the next level, this series will help you turn ideas into intelligent solutions.",
-      "managedBy": "microsoft-developer-events"
-    },
-    {
-      "id": "reactor-27706",
-      "title": "DP-600 in One Hour: Key Concepts, Study Tips + Exam Essentials",
-      "start": "2026-12-01T06:00:00.000Z",
-      "end": "2026-12-01T15:00:00.000Z",
-      "format": "Online",
-      "location": "Worldwide livestream",
-      "topics": [
-        "Data and Analytics",
-        "Fabric"
-      ],
-      "cost": "Free",
-      "language": "English",
-      "organizer": "Microsoft Reactor",
-      "url": "https://developer.microsoft.com/reactor/events/27706",
-      "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
-      "description": "Preparing for DP-600 and not sure where to start? Get a practical walkthrough of the skills covered on the Fabric Analytics Engineer exam, the concepts worth focusing on, and the resources that can help you prepare. You'll leave with a clearer study plan and a better sense of what you're ready for now and what needs a little more work.",
-      "managedBy": "microsoft-developer-events"
-    },
-    {
-      "id": "reactor-27762",
-      "title": "New Year, New Bot - Build Its AI Brain with .NET and Aspire",
-      "start": "2026-12-01T18:00:00.000Z",
-      "end": "2026-12-02T03:00:00.000Z",
-      "format": "Online",
-      "location": "Worldwide livestream",
-      "topics": [
-        "IoT/Edge Computing",
-        "Microsoft AI",
-        "AI",
-        ".NET"
-      ],
-      "cost": "Free",
-      "language": "English",
-      "organizer": "Microsoft Reactor",
-      "url": "https://developer.microsoft.com/reactor/events/27762",
-      "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
-      "description": "Build the bot's AI brain with a .NET backend orchestrated through .NET Aspire. Connect the backend to the StackChan from Episode 1, add the services and observability needed for local development, and create an end-to-end interaction that makes the physical desk robot responsive. This session shows how Aspire helps developers build and run the pieces of a connected AI companion.",
-      "managedBy": "microsoft-developer-events"
-    },
-    {
-      "id": "cloud-expo-netherlands-2026",
-      "title": "Cloud Expo 2026",
-      "start": "2026-12-02",
-      "end": "2026-12-03",
-      "format": "In person",
-      "location": "Expo Houten, Meidoornkade 24, Houten",
-      "topics": [
-        "Azure",
-        "Microsoft 365",
-        "AI",
-        "Security",
-        "Fabric",
-        "MSP"
-      ],
-      "cost": "Free tickets available; registration required",
-      "language": "Dutch / English",
-      "organizer": "Cloud Expo Netherlands",
-      "url": "https://cloudexpo.nl/en/exhibitors/microsoft",
-      "source": "Cloud Expo Netherlands",
-      "verified": "2026-11-20",
-      "description": "Two-day cloud conference with Microsoft sessions on secure AI, Microsoft 365 Copilot, Agent 365, Fabric, security, data governance and MSP opportunities. Daily opening times should be checked on the registration page."
-    },
-    {
-      "id": "reactor-27721",
-      "title": "What the Heck Is Fabric IQ?",
-      "start": "2026-12-02T01:00:00.000Z",
-      "end": "2026-12-02T10:00:00.000Z",
-      "format": "Online",
-      "location": "Worldwide livestream",
-      "topics": [
-        "Data and Analytics",
-        "Microsoft AI",
-        "Fabric",
-        "Copilot",
-        "AI",
-        "Data"
-      ],
-      "cost": "Free",
-      "language": "English",
-      "organizer": "Microsoft Reactor",
-      "url": "https://developer.microsoft.com/reactor/events/27721",
-      "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
-      "description": "ACFabric IQ sounds important, but what is it actually doing? We’ll break down how it uses business context to help AI understand your data, how Copilot fits in, and what grounded answers could look like in real work. Bring your questions. For more information on Data Days and all it has to offer, visit https://aka.ms/DataDays",
-      "managedBy": "microsoft-developer-events"
-    },
-    {
-      "id": "reactor-27742",
-      "title": "Replacing Azure Communication Services Without Rebuilding Your Application",
-      "start": "2026-12-02T05:00:00.000Z",
-      "end": "2026-12-02T14:00:00.000Z",
-      "format": "Online",
-      "location": "Worldwide livestream",
-      "topics": [
-        "AI Applications",
-        "Azure"
-      ],
-      "cost": "Free",
-      "language": "English",
-      "organizer": "Microsoft Reactor",
-      "url": "https://developer.microsoft.com/reactor/events/27742",
-      "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
-      "description": "In this webinar, you'll learn what Infobip and Microsoft have prepared to make your ACS migration smooth - from signup and onboarding with Infobip, to configuring your connection points back to your Azure solution, all the way to sending your first message through Infobip instead of ACS. Along the way, you'll see why Infobip is a natural next step for ACS customers: global reach, feature parity with what you rely on today, and a migration path built to minimize changes to your existing solution. You'll get a firsthand look at the tools available to help you prepare your solutions for a graceful migration away from ACS.",
-      "managedBy": "microsoft-developer-events"
-    },
-    {
-      "id": "reactor-27756",
-      "title": "From Raw Data to AI-Ready: Spark in Fabric",
-      "start": "2026-12-02T06:00:00.000Z",
-      "end": "2026-12-02T15:00:00.000Z",
-      "format": "Online",
-      "location": "Worldwide livestream",
-      "topics": [
-        "Data and Analytics",
-        "Microsoft AI",
-        "Fabric",
-        "AI",
-        "Data"
-      ],
-      "cost": "Free",
-      "language": "English",
-      "organizer": "Microsoft Reactor",
-      "url": "https://developer.microsoft.com/reactor/events/27756",
-      "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
-      "description": "AI is only as useful as the data behind it. We’ll use Spark in Fabric to take a real dataset from raw and messy to clean and usable, while talking through the choices and tradeoffs that come with the work.",
-      "managedBy": "microsoft-developer-events"
-    },
-    {
-      "id": "reactor-27716",
-      "title": "Stop Reporting the Plan. Start Planning in Fabric",
-      "start": "2026-12-02T16:00:00.000Z",
-      "end": "2026-12-03T01:00:00.000Z",
-      "format": "Online",
-      "location": "Worldwide livestream",
-      "topics": [
-        "Data and Analytics",
-        "Fabric",
-        "Data"
-      ],
-      "cost": "Free",
-      "language": "English",
-      "organizer": "Microsoft Reactor",
-      "url": "https://developer.microsoft.com/reactor/events/27716",
-      "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
-      "description": "Reporting tells you what already happened. Planning is about deciding what happens next. We’ll work through a practical scenario that connects actuals, forecasts, decisions, and action inside Fabric. For more information on Data Days and all it has to offer, visit https://aka.ms/DataDays",
-      "managedBy": "microsoft-developer-events"
-    },
-    {
-      "id": "reactor-27488",
-      "title": "New billing and capacity tools in Microsoft Fabric",
-      "start": "2026-12-02T18:00:00.000Z",
-      "end": "2026-12-03T03:00:00.000Z",
-      "format": "Online",
-      "location": "Worldwide livestream",
-      "topics": [
-        "Data and Analytics",
-        "Fabric"
-      ],
-      "cost": "Free",
-      "language": "English",
-      "organizer": "Microsoft Reactor",
-      "url": "https://developer.microsoft.com/reactor/events/27488",
-      "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
-      "description": "Join our product experts for an interactive Q&A session on managing and monitoring Microsoft Fabric capacities. Managing Fabric at scale requires the right visibility, controls, and tools to keep workloads running smoothly. In this session, we'll explore the latest capabilities for capacity management, optimization, and observability. We'll cover new billing tools in Fabric, how to monitor capacity health, optimize performance and cost, reduce throttling, investigate and resolve issues faster, and keep workloads predictable and reliable across your organization. Bring your questions and get practical guidance on monitoring, managing, and optimizing your Fabric environment.",
-      "managedBy": "microsoft-developer-events"
-    },
-    {
-      "id": "poweraddictsnl-fellowmind-2026-12-03",
-      "title": "PowerAddictsNL Community Meetup at Fellowmind",
-      "start": "2026-12-03",
-      "end": "2026-12-03",
-      "format": "In person",
-      "location": "Fellowmind, Netherlands — exact venue pending",
-      "topics": [
-        "Power Platform",
-        "Power Apps",
-        "Power Automate",
-        "Copilot Studio",
-        "Dynamics 365"
-      ],
-      "cost": "Free",
-      "language": "Dutch / English",
-      "organizer": "PowerAddictsNL",
-      "url": "https://www.poweraddicts.nl/join/",
-      "source": "PowerAddictsNL",
-      "verified": "2026-10-23",
-      "description": "Power Platform community evening hosted by Fellowmind. The organizer has confirmed the date and host; the programme, times, exact venue and registration link are still pending."
-    },
-    {
-      "id": "reactor-27707",
-      "title": "Watch Me Build My First Fabric App",
-      "start": "2026-12-03T06:00:00.000Z",
-      "end": "2026-12-03T15:00:00.000Z",
-      "format": "Online",
-      "location": "Worldwide livestream",
-      "topics": [
-        "Data and Analytics",
-        "Fabric"
-      ],
-      "cost": "Free",
-      "language": "English",
-      "organizer": "Microsoft Reactor",
-      "url": "https://developer.microsoft.com/reactor/events/27707",
-      "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
-      "description": "What happens when someone who isn’t a professional developer tries to build a Fabric App? You’ll watch a first-time builder work through it with an expert nearby to help, answer questions, and step in when things go sideways.",
-      "managedBy": "microsoft-developer-events"
-    },
-    {
-      "id": "reactor-27634",
-      "title": ".NET + Foundry, better together",
-      "start": "2026-12-03T17:00:00.000Z",
-      "end": "2026-12-04T02:00:00.000Z",
-      "format": "Online",
-      "location": "Worldwide livestream",
-      "topics": [
-        "AI Applications",
-        "Microsoft AI",
-        "Microsoft Foundry",
-        "AI",
-        ".NET"
-      ],
-      "cost": "Free",
-      "language": "English",
-      "organizer": "Microsoft Reactor",
-      "url": "https://developer.microsoft.com/reactor/events/27634",
-      "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
-      "description": "What can you build with .NET and Microsoft Foundry? Let’s find out together! Join us for a series of practical explorations featuring new SDK capabilities, cool projects, and the latest Foundry features and services. With live demos, code, and plenty of curiosity, each episode offers something new for .NET developers looking to learn, experiment, and build with AI.",
-      "managedBy": "microsoft-developer-events"
-    },
-    {
-      "id": "reactor-27723",
-      "title": "From Insight to Action: Build a Real Workplace App",
-      "start": "2026-12-04T01:00:00.000Z",
-      "end": "2026-12-04T10:00:00.000Z",
-      "format": "Online",
-      "location": "Worldwide livestream",
-      "topics": [
-        "Data and Analytics",
-        "Fabric",
-        "Data"
-      ],
-      "cost": "Free",
-      "language": "English",
-      "organizer": "Microsoft Reactor",
-      "url": "https://developer.microsoft.com/reactor/events/27723",
-      "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
-      "description": "Let’s start with a problem people actually have at work and build something useful around it. We’ll go from data and insight to a working Fabric App, showing the decisions, tradeoffs, and lessons along the way. 📌 This event is part of a series. Learn more here: https://aka.ms/DataDays/FabConRecap/y https://aka.ms/DataDays/IntoCerts/y https://aka.ms/AIatWork/UnderstandIt/y https://aka.ms/AIatWork/BuildIt/y https://aka.ms/AIatWork/ShowIt/y",
-      "managedBy": "microsoft-developer-events"
-    },
-    {
       "id": "reactor-27815",
       "title": "Strengthening Your Cloud Applications: Layer 7 Security Essentials",
       "start": "2026-12-07T07:00:00.000Z",
@@ -440,7 +157,7 @@
       "organizer": "Microsoft Reactor",
       "url": "https://developer.microsoft.com/reactor/events/27815",
       "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
+      "verified": "2026-12-07",
       "description": "This session is designed for IT professionals, cloud architects, and security teams looking to deepen their knowledge of Layer 7 security solutions, with a focus on Azure Web Application Firewall (WAF) and Distributed Denial-of-Service (DDoS) protection. Join us to explore key concepts and practical implementations to help safeguard your applications against emerging threats. We'll cover the importance of Layer 7 security for web traffic and application vulnerabilities, the intricacies of Azure's offerings, and how to deploy these tools effectively to protect your assets.",
       "managedBy": "microsoft-developer-events"
     },
@@ -464,7 +181,7 @@
       "organizer": "Microsoft Reactor",
       "url": "https://developer.microsoft.com/reactor/events/27795",
       "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
+      "verified": "2026-12-07",
       "description": "Get ready for a deep dive into Microsoft Ignite 2026: What's New, What's Next? Explore the latest announcements, innovations, and roadmap across Microsoft AI, Copilot, Microsoft 365, AI agents, Azure, Microsoft Foundry, data, and security. Discover what's changing, what's coming next, and what these innovations mean for developers, IT professionals, and technology leaders. We'll unpack the key highlights, exciting new capabilities, and practical opportunities to start building with Microsoft's latest technologies.",
       "managedBy": "microsoft-developer-events"
     },
@@ -483,7 +200,7 @@
       "organizer": "Microsoft Reactor",
       "url": "https://developer.microsoft.com/reactor/events/27697",
       "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
+      "verified": "2026-12-07",
       "description": "Great dataviz is not just about making something beautiful. It’s about knowing what matters, what to leave out, and how to guide someone through the story. Watch and learn as our experts share their top tips.",
       "managedBy": "microsoft-developer-events"
     },
@@ -505,7 +222,7 @@
       "organizer": "Microsoft Reactor",
       "url": "https://developer.microsoft.com/reactor/events/27746",
       "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
+      "verified": "2026-12-07",
       "description": "Many agentic applications need more than autonomous reasoning—they also need predictable execution, durable state, and clear points of human control. In this session, we’ll take a deeper look at Workflows in the Microsoft Agent Framework and how they provide explicit, graph-based orchestration for coordinating AI agents, functions, and business logic in multi-step applications, using Microsoft Foundry for both the AI model and agent hosting. We’ll explore executors, typed message routing, conditional branches, fan-out and fan-in patterns, streaming events, checkpointing for pause-and-resume scenarios, and human-in-the-loop approval and review, while discussing when explicit workflows are a better fit than letting an agent dynamically decide the next step. The goal is to give developers a practical mental model for designing agentic systems that balance agent autonomy with workflow control, resiliency, and observability.",
       "managedBy": "microsoft-developer-events"
     },
@@ -529,7 +246,7 @@
       "organizer": "Microsoft Reactor",
       "url": "https://developer.microsoft.com/reactor/events/27763",
       "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
+      "verified": "2026-12-07",
       "description": "Build an agentic AI experience with the GitHub Copilot SDK, integrating the agent with the .NET and Aspire backend and the M5Stack StackChan. Explore agent behaviors and tool use, then connect the software to the robot so it can respond through its display and movements. This session demonstrates how an SDK-driven agent can power a physical AI companion.",
       "managedBy": "microsoft-developer-events"
     },
@@ -549,7 +266,7 @@
       "organizer": "Microsoft Reactor",
       "url": "https://developer.microsoft.com/reactor/events/27724",
       "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
+      "verified": "2026-12-07",
       "description": "Let’s put Fabric IQ to work on a real business question. We’ll look at how it uses context to produce a grounded answer, how someone checks that answer, and what it takes to turn the result into a useful next step. 📌 This event is part of a series. Learn more here: https://aka.ms/DataDays/FabConRecap/y https://aka.ms/DataDays/IntoCerts/y https://aka.ms/AIatWork/UnderstandIt/y https://aka.ms/AIatWork/BuildIt/y https://aka.ms/AIatWork/ShowIt/y",
       "managedBy": "microsoft-developer-events"
     },
@@ -569,7 +286,7 @@
       "organizer": "Microsoft Reactor",
       "url": "https://developer.microsoft.com/reactor/events/27759",
       "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
+      "verified": "2026-12-07",
       "description": "Fabric gets plenty of criticism around cost, complexity, and whether you really need the whole platform. Instead of dodging those questions, we’re putting them on the table. Practitioners will test the claims, talk through the tradeoffs, and share where Fabric makes sense and where it may not.",
       "managedBy": "microsoft-developer-events"
     },
@@ -593,7 +310,7 @@
       "organizer": "Microsoft Reactor",
       "url": "https://developer.microsoft.com/reactor/events/27837",
       "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
+      "verified": "2026-12-07",
       "description": "Business answers are scattered across reports, documents, reviews, email and the web, and a Power BI report alone can't explain why the numbers move. See how one Microsoft Foundry agent, grounded in Microsoft IQ, returns a single cited answer inside Microsoft 365 Copilot and Teams. What you'll learn How Work IQ, Fabric IQ, Foundry IQ and Web IQ each add context to one conversation. How Foundry Agent Service combines them and publishes the agent to Copilot and Teams. How every team gets trusted, cited answers that respect user permissions.",
       "managedBy": "microsoft-developer-events"
     },
@@ -679,7 +396,7 @@
       "organizer": "Microsoft Reactor",
       "url": "https://developer.microsoft.com/reactor/events/27717",
       "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
+      "verified": "2026-12-07",
       "description": "The best way to understand Fabric Apps is to see what people are building with them. Community members will share their apps, the problems they were trying to solve, what worked, and what they learned while figuring it out. For more information on Data Days and all it has to offer, visit https://aka.ms/DataDays",
       "managedBy": "microsoft-developer-events"
     },
@@ -699,7 +416,7 @@
       "organizer": "Microsoft Reactor",
       "url": "https://developer.microsoft.com/reactor/events/27765",
       "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
+      "verified": "2026-12-07",
       "description": "Long-running processes fail partway through all the time, whether from a pod restart, an API timeout or a deploy that lands mid-execution. Durable execution means your code survives those failures and resumes exactly where it stopped. This session builds a durable workflow in .NET with Dapr Workflow, runs and debugs it locally with Aspire and the Dapr Dev Dashboard, then moves it to Diagrid's managed durable execution engine with one change to the AppHost. The Diagrid workflow visualizer is used to inspect workflow executions and manage workflows.",
       "managedBy": "microsoft-developer-events"
     },
@@ -720,7 +437,7 @@
       "organizer": "Microsoft Reactor",
       "url": "https://developer.microsoft.com/reactor/events/27790",
       "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
+      "verified": "2026-12-07",
       "description": "Want to build AI agents that work alongside people in Microsoft Teams? This session covers how to design, build and run collaborative agents that fit naturally into the way teams already work. We'll go through best practices for building agents that help people collaborate in chats, channels and meetings. Then we'll show you how to use the Teams SDK and the Developer Portal to build, configure and run your agent from start to finish. You'll also learn which Teams features work best for different types of agents, so you can pick the right approach for your scenario.",
       "managedBy": "microsoft-developer-events"
     },
@@ -763,7 +480,7 @@
       "organizer": "Microsoft Reactor",
       "url": "https://developer.microsoft.com/reactor/events/27703",
       "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
+      "verified": "2026-12-07",
       "description": "We’ve spent Data Days making sense of AI, building with it, and testing what works. Now let’s bring it all together. You’ll see real projects, hear honest lessons from the people who built them, and leave with ideas you can use in your own work.",
       "managedBy": "microsoft-developer-events"
     },
@@ -782,7 +499,7 @@
       "organizer": "Microsoft Reactor",
       "url": "https://developer.microsoft.com/reactor/events/27794",
       "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
+      "verified": "2026-12-07",
       "description": "Join us every month to dive into the latest features in Visual Studio Code. Whether you're a seasoned developer or just starting out, this series will show you how to leverage VS Code to take your development to the next level. Happy coding!",
       "managedBy": "microsoft-developer-events"
     },
@@ -803,7 +520,7 @@
       "organizer": "Microsoft Reactor",
       "url": "https://developer.microsoft.com/reactor/events/27791",
       "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
+      "verified": "2026-12-07",
       "description": "Ready to bring an AI teammate into Microsoft Teams? In this hands-on session, we'll go from zero to a working agent, step by step. We'll start by setting up a starter AI teammate and connecting the services it needs. Next, we'll use the Teams CLI to register the app and run the teammate on your own machine. To finish, we'll install it in Teams and test its first conversation, so you leave with a working agent you can keep building on.",
       "managedBy": "microsoft-developer-events"
     },
@@ -817,8 +534,6 @@
       "topics": [
         "Data and Analytics",
         "Microsoft AI",
-        "Fabric",
-        "Copilot",
         "AI",
         "Data"
       ],
@@ -827,8 +542,29 @@
       "organizer": "Microsoft Reactor",
       "url": "https://developer.microsoft.com/reactor/events/27725",
       "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
-      "description": "ACFabric IQ sounds important, but what is it actually doing? We’ll break down how it uses business context to help AI understand your data, how Copilot fits in, and what grounded answers could look like in real work. Bring your questions. 📌 This event is part of a series. Learn more here: https://aka.ms/DataDays/FabConRecap/y https://aka.ms/DataDays/IntoCerts/y https://aka.ms/AIatWork/UnderstandIt/y https://aka.ms/AIatWork/BuildIt/y https://aka.ms/AIatWork/ShowIt/y",
+      "verified": "2026-12-07",
+      "description": "Data Days ends the way it started: with the community. In this last session of the series, four community builders show what they learned and built during Data Days, from first experiments to working solutions. There will be few slides. Each speaker gives a live demo of a real project and talks through what worked, what didn't and what they'd try next. Come see what's possible when people learn in the open, build together and share as they go. Bring your questions and your ideas for 2027. You'll leave with practical patterns you can reuse and plenty of inspiration to start your own project 📌 This event is part of a series. Learn more here: https://aka.ms/DataDays/FabConRecap/y https://aka.ms/DataDays/IntoCerts/y https://aka.ms/AIatWork/UnderstandIt/y https://aka.ms/AIatWork/BuildIt/y https://aka.ms/AIatWork/ShowIt/y",
+      "managedBy": "microsoft-developer-events"
+    },
+    {
+      "id": "reactor-27723",
+      "title": "From Insight to Action: Build a Real Workplace App",
+      "start": "2026-12-11T01:00:00.000Z",
+      "end": "2026-12-11T10:00:00.000Z",
+      "format": "Online",
+      "location": "Worldwide livestream",
+      "topics": [
+        "Data and Analytics",
+        "Fabric",
+        "Data"
+      ],
+      "cost": "Free",
+      "language": "English",
+      "organizer": "Microsoft Reactor",
+      "url": "https://developer.microsoft.com/reactor/events/27723",
+      "source": "Microsoft Reactor",
+      "verified": "2026-12-07",
+      "description": "Let’s start with a problem people actually have at work and build something useful around it. We’ll go from data and insight to a working Fabric App, showing the decisions, tradeoffs, and lessons along the way. 📌 This event is part of a series. Learn more here: https://aka.ms/DataDays/FabConRecap/y https://aka.ms/DataDays/IntoCerts/y https://aka.ms/AIatWork/UnderstandIt/y https://aka.ms/AIatWork/BuildIt/y https://aka.ms/AIatWork/ShowIt/y",
       "managedBy": "microsoft-developer-events"
     },
     {
@@ -848,7 +584,7 @@
       "organizer": "Microsoft Reactor",
       "url": "https://developer.microsoft.com/reactor/events/27792",
       "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
+      "verified": "2026-12-07",
       "description": "Your AI teammate works in a one-to-one chat. Now it's time to bring it into the team. In this session, we'll take a working agent and extend it into a real collaboration scenario in Microsoft Teams. First, we'll add the permissions and capabilities your teammate needs to work in a shared space like a channel or group chat. Then we'll look at how it can use tools, cards and targeted messages to help the team act on the conversation, not just follow it.",
       "managedBy": "microsoft-developer-events"
     },
@@ -871,8 +607,31 @@
       "organizer": "Microsoft Reactor",
       "url": "https://developer.microsoft.com/reactor/events/27796",
       "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
+      "verified": "2026-12-07",
       "description": "Move beyond AI-assisted productivity to an AI-first enterprise, where the New Microsoft 365 Copilot with Copilot Cowork, Code, Autopilot and intelligent agents work alongside people to transform business processes, accelerate innovation, and unlock measurable business value, powered by organizational intelligence and built on a foundation of trust.",
+      "managedBy": "microsoft-developer-events"
+    },
+    {
+      "id": "reactor-27853",
+      "title": "GitHub Copilot Day",
+      "start": "2026-12-15T16:00:00.000Z",
+      "end": "2026-12-16T03:00:00.000Z",
+      "format": "Online",
+      "location": "Worldwide livestream",
+      "topics": [
+        "Developer Tools",
+        "Microsoft AI",
+        "Copilot",
+        "GitHub",
+        "AI"
+      ],
+      "cost": "Free",
+      "language": "English",
+      "organizer": "Microsoft Reactor",
+      "url": "https://developer.microsoft.com/reactor/events/27853",
+      "source": "Microsoft Reactor",
+      "verified": "2026-12-07",
+      "description": "Join us live to see how GitHub Copilot keeps your work moving from idea to merge, using Copilot Fusion to choose the right models for each task and automations to run the work that repeats, so you can focus on what ships. Then try the workflows yourself. What you’ll explore at Copilot Day: Focus on the outcome, not the model. Copilot Fusion determines whether to use one model or combine multiple models, balancing quality, speed, and cost for the task. Design workflows that fit how you build. Describe recurring work once, and Copilot runs it on a schedule, on a repository event, or on demand. Every run is logged, spending limits keep costs in check, and you review what changes. Preview a new way to plan and ship as a team. Get a sneak peek at where GitHub Copilot is headed and what it means for you and your team.",
       "managedBy": "microsoft-developer-events"
     },
     {
@@ -895,7 +654,7 @@
       "organizer": "Microsoft Reactor",
       "url": "https://developer.microsoft.com/reactor/events/27670",
       "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
+      "verified": "2026-12-07",
       "description": "AI on Linux is only part of the story. In this demo-led session, Karl Abbott explores how AI can assist with operating Linux environments on Azure. Join this demo-led session exploring AI-assisted Linux operations on Azure. Follow a real-world workflow as an application is deployed, monitored, intentionally disrupted, and troubleshot with AI assistance. See GitHub Copilot in action and explore how Azure agents can complement the operational toolkit. Leave with practical ideas for bringing AI into day-to-day Linux operations, from deployment and observability to troubleshooting. Resources: https://learn.microsoft.com/en-us/linux/",
       "managedBy": "microsoft-developer-events"
     },
@@ -918,7 +677,7 @@
       "organizer": "Microsoft Reactor",
       "url": "https://developer.microsoft.com/reactor/events/27483",
       "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
+      "verified": "2026-12-07",
       "description": "Copilot Dev Camp Summit – Winter Edition 2026 is a global, community-driven event designed for developers and makers to explore the latest innovations in Microsoft 365 Copilot and extensibility. Join us for a curated set of sessions, live demos, and real-world insights covering topics such as declarative agents, custom engines, and integration patterns—alongside inspiring stories from the community. Whether you're building your first Copilot experience or scaling advanced scenarios, the Summit offers practical guidance, hands-on learning, and opportunities to connect with experts and peers worldwide. Learn more about Copilot Dev Camp",
       "managedBy": "microsoft-developer-events"
     },
@@ -961,7 +720,7 @@
       "organizer": "Microsoft Reactor",
       "url": "https://developer.microsoft.com/reactor/events/27766",
       "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
+      "verified": "2026-12-07",
       "description": "Agents are long running, stateful and expensive. When one crashes halfway through a multi-step task, you lose its progress, its memory and the tokens you've already spent. This session shows how durable execution makes Microsoft Agent Framework agents production-ready with Dapr and Diagrid: every step is checkpointed, memory survives restarts, and agents communicate over pub/sub. We then deploy to AKS to show why AKS plus Diagrid is a strong platform for durable agents on Kubernetes.",
       "managedBy": "microsoft-developer-events"
     },
@@ -985,7 +744,7 @@
       "organizer": "Microsoft Reactor",
       "url": "https://developer.microsoft.com/reactor/events/27780",
       "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
+      "verified": "2026-12-07",
       "description": "Microsoft Foundry gives you hosting, identity and models for your agents. This session adds Agents are long running, stateful and expensive. When one crashes halfway through a multi-step task, you lose its progress, its memory and the tokens you've already spent. This session shows how durable execution makes Microsoft Agent Framework agents production-ready with Dapr and Diagrid: every step is checkpointed, memory survives restarts, and agents communicate over pub/sub. We then deploy to AKS to show why AKS plus Diagrid is a strong platform for durable agents on Kubernetes. as the durable execution layer underneath. You write agent workflows as plain sequential code, the engine handles recovery through deterministic replay, and workflow state lives in an Azure database you choose, such as Azure Database for PostgreSQL. It works with any agent framework, from MAF in .NET to LangGraph or CrewAI in Python, all running on Foundry with one durable execution engine.",
       "managedBy": "microsoft-developer-events"
     },
@@ -1005,7 +764,7 @@
       "organizer": "Microsoft Reactor",
       "url": "https://developer.microsoft.com/reactor/events/27814",
       "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
+      "verified": "2026-12-07",
       "description": "Teams that manage Azure through the portal or with scripts often cannot repeat a deployment exactly or review a change before it happens. This session teaches the fundamentals of Bicep to people who are new to infrastructure as code. I am a product manager at Microsoft on Azure Bicep and owning Deployment Stacks. Bicep is Azure's native infrastructure as code language, and it is stateless, so there is no state file to manage. In the demo I write a Bicep file in VS Code, use IntelliSense and the linter to catch mistakes as I type, and deploy it with the Azure CLI. I then use Azure Verified Modules, which provide ready-made Bicep modules for common resources, and deploy the environment as a deployment stack, which manages a group of resources as a single unit. Before each change, Stacks What-If shows exactly which resources will be created, modified, or deleted, and deny settings block deletes made outside the stack. The result is a first Bicep deployment you can repeat, review, and build on. Everything runs live from VS Code and the Azure CLI. What attendees will learn: - How to write and deploy a Bicep file in VS Code with the Azure CLI. - How Azure Verified Modules provide ready-made Bicep modules for common resources. - How a deployment stack and Stacks What-If let you see and control every change to an environment.",
       "managedBy": "microsoft-developer-events"
     },
@@ -1026,7 +785,7 @@
       "organizer": "Microsoft Reactor",
       "url": "https://developer.microsoft.com/reactor/events/27850",
       "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
+      "verified": "2026-12-07",
       "description": "AI coding agents are becoming an increasingly important interface between developers and the technologies they use. They discover SDKs, choose APIs, read documentation, and write code. Whether they pick your technology, and whether they use it correctly, can directly affect how developers perceive your product. But how do you know if your technology works well with AI agents? In this session, we'll introduce Agent Experience (AX) and explore two essential questions: How likely are agents to discover and choose your technology (propensity), and how effectively can they use it to complete real development tasks (efficacy)? Using real-world examples, we'll show how to measure both, identify where agents struggle, and improve their outcomes. We'll explore how documentation, APIs, CLIs, skills, and MCP servers influence agent behavior, and why adding an agent extension isn't always the right solution. You'll learn how to approach Agent Experience systematically: - establish a baseline - measure outcomes and cost - investigate failures - make targeted improvements - verify that your changes actually help Because making your technology agent-friendly shouldn't be a guessing game.",
       "managedBy": "microsoft-developer-events"
     },
@@ -1048,32 +807,8 @@
       "organizer": "Microsoft Reactor",
       "url": "https://developer.microsoft.com/reactor/events/27744",
       "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
+      "verified": "2026-12-07",
       "description": "Learn how to bring more automation into your operations without losing control. We’ll walk through how Azure SRE Agent helps guardrail your operations and showcase new capabilities designed to help you govern and scale agentic operations with confidence. Get started at https://sre.azure.com/",
-      "managedBy": "microsoft-developer-events"
-    },
-    {
-      "id": "reactor-27736",
-      "title": "Build enterprise-ready, AI-powered, collaborative apps with SharePoint Embedded",
-      "start": "2027-01-19T18:00:00.000Z",
-      "end": "2027-01-20T03:00:00.000Z",
-      "format": "Online",
-      "location": "Worldwide livestream",
-      "topics": [
-        "AI Applications",
-        "Microsoft AI",
-        "Microsoft 365",
-        "Copilot",
-        "AI",
-        "Security"
-      ],
-      "cost": "Free",
-      "language": "English",
-      "organizer": "Microsoft Reactor",
-      "url": "https://developer.microsoft.com/reactor/events/27736",
-      "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
-      "description": "Your application needs documents. Do you really want to build and maintain a document platform? SharePoint Embedded provides a Microsoft 365-powered content layer for building collaborative, enterprise-ready applications. Through APIs, you can incorporate Microsoft 365 file and document storage, Office collaboration, Microsoft Purview compliance, and Copilot into your own custom and line-of-business applications while keeping content within a customer’s Microsoft 365 tenant. SharePoint Embedded offers more capabilities than blob storage when compliance and Office collaboration matter more than raw object storage. In this session, you’ll learn about: What architecture and key decisions are behind a SharePoint Embedded application and how it compares to other platforms How to move from idea to implementation with the SharePoint Embedded MCP server and Visual Studio Code extensions How to ground AI on enterprise content without an external vector database You’ll leave with a practical approach for building an app that’s ready to take advantage of Copilot, agents, and the next generation of intelligent experiences grounded in enterprise content.",
       "managedBy": "microsoft-developer-events"
     },
     {
@@ -1095,8 +830,31 @@
       "organizer": "Microsoft Reactor",
       "url": "https://developer.microsoft.com/reactor/events/27812",
       "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
+      "verified": "2026-12-07",
       "description": "Explore the GitHub Copilot app, session modes, worktrees, and context management. Using the course's Book App, you'll create an isolated session, plan and implement a bug fix, and validate changes with tests, builds, and browser previews. You'll then create a pull request, review feedback, and investigate failing checks while learning how to supervise agent-driven development. This session covers chapters 01, 02, 03 from the GitHub Copilot app for Beginners course.",
+      "managedBy": "microsoft-developer-events"
+    },
+    {
+      "id": "reactor-27813",
+      "title": "GitHub Copilot App Hands-On: Skills, Custom Agents, MCP, and Plugins",
+      "start": "2027-01-20T17:00:00.000Z",
+      "end": "2027-01-21T02:30:00.000Z",
+      "format": "Online",
+      "location": "Worldwide livestream",
+      "topics": [
+        "AI Applications",
+        "Microsoft AI",
+        "Copilot",
+        "GitHub",
+        "AI"
+      ],
+      "cost": "Free",
+      "language": "English",
+      "organizer": "Microsoft Reactor",
+      "url": "https://developer.microsoft.com/reactor/events/27813",
+      "source": "Microsoft Reactor",
+      "verified": "2026-12-07",
+      "description": "In this session, you’ll learn how to customize what GitHub Copilot knows, how it approaches repeatable tasks, and which tools it can use. You’ll compare one-time prompts, repository instructions, skills, custom agents, Model Context Protocol servers, and plugins so you can choose the right option for each workflow. You’ll update and invoke a reusable Book App review skill, then create a read-only custom agent with only the tools it needs to explain the application. You’ll also connect an MCP server to retrieve current documentation and compare that guidance with the local code without sending repository content to the external service. Finally, you’ll see how plugins package skills, agents, MCP servers, and other capabilities for installation and reuse. This session covers chapters 04, 05 from the GitHub Copilot app for Beginners course.",
       "managedBy": "microsoft-developer-events"
     },
     {
@@ -1122,6 +880,28 @@
       "description": "Power Platform community meetup hosted by InSpark. The organizer has announced the date; programme, time, exact venue and registration link are still pending."
     },
     {
+      "id": "reactor-27891",
+      "title": "GitHub Copilot App Hands-On: Canvases and Automations",
+      "start": "2027-01-21T17:00:00.000Z",
+      "end": "2027-01-22T02:30:00.000Z",
+      "format": "Online",
+      "location": "Worldwide livestream",
+      "topics": [
+        "AI Applications",
+        "Microsoft AI",
+        "Copilot",
+        "GitHub"
+      ],
+      "cost": "Free",
+      "language": "English",
+      "organizer": "Microsoft Reactor",
+      "url": "https://developer.microsoft.com/reactor/events/27891",
+      "source": "Microsoft Reactor",
+      "verified": "2026-12-07",
+      "description": "Learn how to use canvases and automations to organize and streamline development workflows. You'll create a shared canvas to track a Book App feature's plan, progress, and validation results. Then, you'll build and schedule an automation that reports pull request readiness, explore event-triggered and cloud automations, and learn how to keep automated workflows safe and focused. This session covers chapters 06, 07 from the GitHub Copilot app for Beginners course.",
+      "managedBy": "microsoft-developer-events"
+    },
+    {
       "id": "reactor-27844",
       "title": "Get More Done with GitHub Copilot in JetBrains IDEs",
       "start": "2027-01-27T03:00:00.000Z",
@@ -1140,7 +920,7 @@
       "organizer": "Microsoft Reactor",
       "url": "https://developer.microsoft.com/reactor/events/27844",
       "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
+      "verified": "2026-12-07",
       "description": "In this live session, watch GitHub Copilot in action using IntelliJ IDEA. Run parallel agents, use your own tools, stay secure, track costs, and modernize a legacy app. We'll also briefly cover the latest GitHub Universe and Microsoft Ignite announcements, including Copilot Fusion. You Will Learn: • Run Copilot agents in parallel • Customize Copilot with skills and MCP • Sandbox agents and manage policies • Track and cut AI task costs • Modernize a legacy app • Explore GitHub Universe and Microsoft Ignite announcements, including Copilot Fusion Who Should Attend • Developers using JetBrains IDEs • Teams adopting GitHub Copilot",
       "managedBy": "microsoft-developer-events"
     },
@@ -1161,8 +941,55 @@
       "organizer": "Microsoft Reactor",
       "url": "https://developer.microsoft.com/reactor/events/27816",
       "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
+      "verified": "2026-12-07",
       "description": "Once an Azure environment is deployed, it rarely stays the way the code describes it: people change settings in the portal, delete resources by hand, and leave old resources running. Deployment stacks are Azure's standard for managing infrastructure as code across that lifecycle, with drift detection and governance built in. I am a product manager at Microsoft on Azure Bicep and owning Deployment Stacks. Bicep is Azure's native infrastructure as code language and a stateless alternative to Terraform, so there is no state file to store, secure, or keep in sync. A deployment stack is a resource that manages a group of resources as a single unit across its lifecycle. In the demo I deploy an environment from Bicep as a deployment stack, then change a security rule and delete a resource in the portal. Stacks What-If with the same template lists those changes, and one more deployment puts the environment back. I then set deny settings so managed resources cannot be changed or deleted outside the stack, and choose whether resources removed from the template are detached or deleted. When the environment is no longer needed, a single delete removes everything the stack manages. Everything runs live from the Azure CLI. The tools are Azure specific; the practices apply to any infrastructure as code workflow. What attendees will learn: How a deployment stack manages an Azure environment as one unit, from the first deployment to the final delete. How to find drift with Stacks What-If and bring the environment back to what the code describes. How to govern changes with deny settings, and choose what happens to resources removed from the template.",
+      "managedBy": "microsoft-developer-events"
+    },
+    {
+      "id": "reactor-27852",
+      "title": "Better Together: The GitHub Copilot App and IntelliJ IDEA",
+      "start": "2027-02-03T03:00:00.000Z",
+      "end": "2027-02-03T12:00:00.000Z",
+      "format": "Online",
+      "location": "Worldwide livestream",
+      "topics": [
+        "Developer Tools",
+        "Microsoft AI",
+        "Copilot",
+        "GitHub",
+        "AI"
+      ],
+      "cost": "Free",
+      "language": "English",
+      "organizer": "Microsoft Reactor",
+      "url": "https://developer.microsoft.com/reactor/events/27852",
+      "source": "Microsoft Reactor",
+      "verified": "2026-12-07",
+      "description": "See the GitHub Copilot app and IntelliJ IDEA work as a team on a Java app. We build a feature with the Copilot app, then bring it into IntelliJ to test and profile it. When a bug turns up, watch Copilot use IntelliJ's own MCP tools to track it down and fix it. You Will Learn: • Build features with agents in the GitHub Copilot app • Test and profile your code in IntelliJ IDEA • Let Copilot debug with IntelliJ's tools",
+      "managedBy": "microsoft-developer-events"
+    },
+    {
+      "id": "reactor-27736",
+      "title": "Build enterprise-ready, AI-powered, collaborative apps with SharePoint Embedded",
+      "start": "2027-02-03T18:00:00.000Z",
+      "end": "2027-02-04T03:00:00.000Z",
+      "format": "Online",
+      "location": "Worldwide livestream",
+      "topics": [
+        "AI Applications",
+        "Microsoft AI",
+        "Microsoft 365",
+        "Copilot",
+        "AI",
+        "Security"
+      ],
+      "cost": "Free",
+      "language": "English",
+      "organizer": "Microsoft Reactor",
+      "url": "https://developer.microsoft.com/reactor/events/27736",
+      "source": "Microsoft Reactor",
+      "verified": "2026-12-07",
+      "description": "Your application needs documents. Do you really want to build and maintain a document platform? SharePoint Embedded provides a Microsoft 365-powered content layer for building collaborative, enterprise-ready applications. Through APIs, you can incorporate Microsoft 365 file and document storage, Office collaboration, Microsoft Purview compliance, and Copilot into your own custom and line-of-business applications while keeping content within a customer’s Microsoft 365 tenant. SharePoint Embedded offers more capabilities than blob storage when compliance and Office collaboration matter more than raw object storage. In this session, you’ll learn about: What architecture and key decisions are behind a SharePoint Embedded application and how it compares to other platforms How to move from idea to implementation with the SharePoint Embedded MCP server and Visual Studio Code extensions How to ground AI on enterprise content without an external vector database You’ll leave with a practical approach for building an app that’s ready to take advantage of Copilot, agents, and the next generation of intelligent experiences grounded in enterprise content.",
       "managedBy": "microsoft-developer-events"
     },
     {
@@ -1184,7 +1011,7 @@
       "organizer": "Microsoft Reactor",
       "url": "https://developer.microsoft.com/reactor/events/27836",
       "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
+      "verified": "2026-12-07",
       "description": "One Bicep file works well for one team and one environment, but it gets hard to share, review, and keep consistent once several teams and environments depend on it. This session picks up where Bicep 101 ends and shows how to scale a Bicep codebase. I am a product manager at Microsoft on Azure Bicep and owning Deployment Stacks. Bicep is Azure's native infrastructure as code language and a stateless alternative to Terraform, so there is no state file to store, secure, or keep in sync. In the demo I split a single Bicep file into modules, replace hand-written resources with Azure Verified Modules, and publish a shared module to a private registry so other teams use the same version. I add a parameters file for each environment and user-defined types, so a wrong value fails before anything is deployed, and set linter rules for the whole repository in bicepconfig.json. I then use GitHub Copilot to bring resources that were built by hand into the same code and add a GitHub Actions pipeline that runs Stacks What-If before every deployment, which confirms that adopting those resources changes nothing in Azure. The result is Bicep code that many teams can share and deploy the same way. Everything runs live from VS Code, GitHub, and the Azure CLI. What attendees will learn: How to structure Bicep with modules, Azure Verified Modules, and a private registry that several teams can share. How to keep environments consistent with parameters files, user-defined types, and linter rules. How to bring hand-built resources into code with GitHub Copilot and check every deployment with Stacks What-If.",
       "managedBy": "microsoft-developer-events"
     },
@@ -1208,7 +1035,7 @@
       "organizer": "Microsoft Reactor",
       "url": "https://developer.microsoft.com/reactor/events/27445",
       "source": "Microsoft Reactor",
-      "verified": "2026-11-30",
+      "verified": "2026-12-07",
       "description": "Demo heavy content on how we are building agentic workflows: How Microsoft 1ES uses agentic AI to take on security and compliance at scale. How we build and use Azure SRE Agent with agentic workflows From Copilots to Coworkers: How AI Agents Are Transforming Azure Networking Operations How Microsoft 365 built a platform engineering layer on AKS to ship faster at global scale Running Foundry Agent Service on Azure Container Apps.",
       "managedBy": "microsoft-developer-events"
     }
